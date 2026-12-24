@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "recruitment-ai-mcp"
-version = "1.0.8"
+version = "1.0.9"
 readme = "README.md"
 description = "Recruitment Ai automation via MCP. Includes generate job description, score cv, generate interview questions. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,5 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-recruitment-ai-mcp = "server:main"
-recruitment_ai_mcp = "server:main"
+recruitment-ai-mcp = "recruitment_ai_mcp.server:main"
+recruitment_ai_mcp = "recruitment_ai_mcp.server:main"
+
+[tool.setuptools]
+packages = ["recruitment_ai_mcp"]
